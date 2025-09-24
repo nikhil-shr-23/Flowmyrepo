@@ -1,3 +1,23 @@
+## Flow Diagrammer (Next.js)
+
+Minimal demo that turns natural language or a GitHub URL into a React Flow diagram using Gemini, and exports as SVG.
+
+### Setup
+
+1. Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_GOOGLE_API_KEY`.
+2. Install deps: `npm install`
+3. Run: `npm run dev`
+
+### Usage
+
+- Enter a prompt or a GitHub repo URL, click Generate/Analyze.
+- Edit node colors via the small color dot.
+- Export SVG and embed in README:
+
+```md
+![Diagram](./diagram.svg)
+```
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
